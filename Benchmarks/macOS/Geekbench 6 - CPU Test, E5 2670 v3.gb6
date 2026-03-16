@@ -1,0 +1,1405 @@
+{
+  "date": "2026-03-16 13:53:12 -0300",
+  "document_type": 0,
+  "document_version": 6,
+  "branch": "rosedale-main-build",
+  "build": 603552,
+  "checksum": "b6d2a8da856e38466fea14b4494e317c46258b24",
+  "commit": "ebcc98e6ce",
+  "options": {
+    "iterations": 5,
+    "cpu_workers": 0,
+    "memory_workers": 0,
+    "workload_gap": 5000
+  },
+  "platform": {
+    "os": "macOS",
+    "architecture": "x86_64",
+    "bits": 64
+  },
+  "processor_frequency": {
+    "frequencies": [
+      3418,
+      3477,
+      3475,
+      3252,
+      3116,
+      3161,
+      3488,
+      3502,
+      3489,
+      3498,
+      3366,
+      3452,
+      3413,
+      3286,
+      3443,
+      3480,
+      3363,
+      3495,
+      3438,
+      3487,
+      3466,
+      3401,
+      3330,
+      3401,
+      3471,
+      3471,
+      3441,
+      3429,
+      3505,
+      3488,
+      3466,
+      3403,
+      3202,
+      3478,
+      3488
+    ]
+  },
+  "runtime": 383.73697583100005,
+  "system_uuid": "17250bf73ba2d846d39f7c4cd51fbf19c8bc8736",
+  "clock": 0.0055172020000000006,
+  "uuid": "1f14eb1c636e416e9332e3d48c870317",
+  "version": "Geekbench 6.5.0",
+  "metrics": [
+    {
+      "id": 1,
+      "value": "macOS AVX2",
+      "ivalue": 0
+    },
+    {
+      "id": 2,
+      "value": "Clang 16.0.0 ",
+      "ivalue": 0
+    },
+    {
+      "id": 3,
+      "value": "macOS 26.3.2 (Build 25D2140)",
+      "ivalue": 0
+    },
+    {
+      "id": 4,
+      "value": "MacPro7,1",
+      "ivalue": 0
+    },
+    {
+      "id": 5,
+      "value": "MacPro7,1",
+      "ivalue": 0
+    },
+    {
+      "id": 6,
+      "value": "Acidanthera Mac-27AD2F918AE68F61 MacPro7,1",
+      "ivalue": 0
+    },
+    {
+      "id": 7,
+      "value": "GenuineIntel Family 6 Model 63 Stepping 2",
+      "ivalue": 0
+    },
+    {
+      "id": 8,
+      "value": "Intel(R) Xeon(R) CPU E5-2699 v3 @ 2.30GHz",
+      "ivalue": 0
+    },
+    {
+      "id": 9,
+      "value": "Intel Xeon E5-2699 v3",
+      "ivalue": 0
+    },
+    {
+      "id": 12,
+      "value": "36",
+      "ivalue": 36
+    },
+    {
+      "id": 13,
+      "value": "18",
+      "ivalue": 18
+    },
+    {
+      "id": 14,
+      "value": "1",
+      "ivalue": 1
+    },
+    {
+      "id": 15,
+      "value": "2.30 GHz",
+      "ivalue": 2300000000
+    },
+    {
+      "id": 17,
+      "value": "32.0 KB",
+      "ivalue": 32768
+    },
+    {
+      "id": 18,
+      "value": "18",
+      "ivalue": 18
+    },
+    {
+      "id": 19,
+      "value": "32.0 KB",
+      "ivalue": 32768
+    },
+    {
+      "id": 20,
+      "value": "18",
+      "ivalue": 18
+    },
+    {
+      "id": 21,
+      "value": "256 KB",
+      "ivalue": 262144
+    },
+    {
+      "id": 22,
+      "value": "18",
+      "ivalue": 18
+    },
+    {
+      "id": 23,
+      "value": "45.0 MB",
+      "ivalue": 47185920
+    },
+    {
+      "id": 24,
+      "value": "1",
+      "ivalue": 1
+    },
+    {
+      "id": 25,
+      "value": "0.00 B",
+      "ivalue": 0
+    },
+    {
+      "id": 26,
+      "value": "1",
+      "ivalue": 1
+    },
+    {
+      "id": 27,
+      "value": "400 MHz",
+      "ivalue": 400000000
+    },
+    {
+      "id": 29,
+      "value": "32.0 GB",
+      "ivalue": 34359738368
+    },
+    {
+      "id": 30,
+      "value": "DDR4",
+      "ivalue": 0
+    },
+    {
+      "id": 31,
+      "value": "Acidanthera 2087.0.0.0.0",
+      "ivalue": 0
+    },
+    {
+      "id": 34,
+      "value": "AMD Radeon RX 550",
+      "ivalue": 0
+    },
+    {
+      "id": 38,
+      "value": "Acidanthera",
+      "ivalue": 0
+    },
+    {
+      "id": 39,
+      "value": "0x7",
+      "ivalue": 7
+    },
+    {
+      "id": 45,
+      "value": "1",
+      "ivalue": 1
+    },
+    {
+      "id": 46,
+      "value": "18 Cores",
+      "ivalue": 0
+    },
+    {
+      "id": 47,
+      "value": "18",
+      "ivalue": 18
+    },
+    {
+      "id": 74,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 75,
+      "value": "1066 MHz",
+      "ivalue": 1066
+    },
+    {
+      "id": 87,
+      "value": "2133 MT/s",
+      "ivalue": 2133
+    },
+    {
+      "id": 88,
+      "value": "Clang",
+      "ivalue": 0
+    },
+    {
+      "id": 89,
+      "value": "2300 MHz",
+      "ivalue": 2300
+    },
+    {
+      "id": 90,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 93,
+      "value": "36",
+      "ivalue": 36
+    },
+    {
+      "id": 94,
+      "value": "0x1",
+      "ivalue": 1
+    },
+    {
+      "id": 117,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21026,
+      "value": "True",
+      "ivalue": 1
+    },
+    {
+      "id": 21032,
+      "value": "True",
+      "ivalue": 1
+    },
+    {
+      "id": 21033,
+      "value": "True",
+      "ivalue": 1
+    },
+    {
+      "id": 21044,
+      "value": "True",
+      "ivalue": 1
+    },
+    {
+      "id": 21051,
+      "value": "True",
+      "ivalue": 1
+    },
+    {
+      "id": 21057,
+      "value": "True",
+      "ivalue": 1
+    },
+    {
+      "id": 21060,
+      "value": "True",
+      "ivalue": 1
+    },
+    {
+      "id": 21133,
+      "value": "True",
+      "ivalue": 1
+    },
+    {
+      "id": 21144,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21145,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21157,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21158,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21159,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21169,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21171,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21215,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21217,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 21260,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22001,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22003,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22005,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22006,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22010,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22020,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22022,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22045,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22058,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22061,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 22069,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 23002,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 23019,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 23020,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 23021,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 23030,
+      "value": "False",
+      "ivalue": 0
+    },
+    {
+      "id": 20000,
+      "value": "sse2 sse3 pclmul fma3 sse41 aesni avx avx2",
+      "ivalue": 0
+    },
+    {
+      "id": 84,
+      "value": "",
+      "ivalue": 383736
+    },
+    {
+      "id": 85,
+      "value": "",
+      "ivalue": 383000
+    },
+    {
+      "id": 86,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 10,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 11,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 16,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 28,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 76,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 77,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 78,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 79,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 80,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 81,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 82,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 32,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 33,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 66,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 67,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 68,
+      "value": "",
+      "ivalue": 0
+    },
+    {
+      "id": 69,
+      "value": "",
+      "ivalue": 0
+    }
+  ],
+  "multicore_score": 7932,
+  "score": 1042,
+  "valid": 1,
+  "sections": [
+    {
+      "name": "Single-Core",
+      "id": 1,
+      "score": 1042,
+      "valid": 1,
+      "workloads": [
+        {
+          "name": "File Compression",
+          "id": 101,
+          "units": 2,
+          "threads": 1,
+          "score": 1012,
+          "factory_clock": 1.5601599730000002,
+          "factory_runtime": 0.27253887800000004,
+          "workload_clock": 1.832738065,
+          "runtime": 4.1052137142500005,
+          "runtime_warmup": 4.1546160319999998,
+          "runtimes": [
+            4.1145622480000004,
+            4.0699661800000007,
+            4.1472559910000006,
+            4.0890704380000003
+          ],
+          "valid": 1,
+          "rate": 152357281.1395686,
+          "work": 625459200,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Navigation",
+          "id": 102,
+          "units": 26,
+          "threads": 1,
+          "score": 1270,
+          "factory_clock": 27.414416077000002,
+          "factory_runtime": 6.2559999999999997e-5,
+          "workload_clock": 27.414508255000001,
+          "runtime": 3.1374389552500004,
+          "runtime_warmup": 3.2064598040000001,
+          "runtimes": [
+            3.1706300740000004,
+            3.1396424230000002,
+            3.1165645000000004,
+            3.1229188240000001
+          ],
+          "valid": 1,
+          "rate": 7.6495512238859193,
+          "work": 24,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "HTML5 Browser",
+          "id": 103,
+          "units": 25,
+          "threads": 1,
+          "score": 1148,
+          "factory_clock": 48.688400549000001,
+          "factory_runtime": 0.043860546,
+          "workload_clock": 48.732280549000002,
+          "runtime": 0.34041776475000002,
+          "runtime_warmup": 0.54082638400000005,
+          "runtimes": [
+            0.34123741500000004,
+            0.34201301100000003,
+            0.33885594300000005,
+            0.33956469
+          ],
+          "valid": 1,
+          "rate": 23.500536189335282,
+          "work": 8,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "PDF Renderer",
+          "id": 104,
+          "units": 9,
+          "threads": 1,
+          "score": 1118,
+          "factory_clock": 55.749608331000005,
+          "factory_runtime": 0.011997958000000001,
+          "workload_clock": 55.761630977000003,
+          "runtime": 1.3541143587500002,
+          "runtime_warmup": 1.5821459130000002,
+          "runtimes": [
+            1.3349920130000001,
+            1.332034919,
+            1.367465288,
+            1.3819652150000001
+          ],
+          "valid": 1,
+          "rate": 25790465.75670173,
+          "work": 34923240,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Photo Library",
+          "id": 105,
+          "units": 20,
+          "threads": 1,
+          "score": 798,
+          "factory_clock": 67.786331877999999,
+          "factory_runtime": 0.13201273200000002,
+          "workload_clock": 67.918366343000002,
+          "runtime": 1.4765932377500002,
+          "runtime_warmup": 1.6165027760000001,
+          "runtimes": [
+            1.4913207390000001,
+            1.4659691490000002,
+            1.4966238060000001,
+            1.4524592570000001
+          ],
+          "valid": 1,
+          "rate": 10.835753267013766,
+          "work": 16,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Clang",
+          "id": 201,
+          "units": 23,
+          "threads": 1,
+          "score": 1196,
+          "factory_clock": 82.387383827000008,
+          "factory_runtime": 0.019177045,
+          "workload_clock": 82.406585840000005,
+          "runtime": 1.3276909862499999,
+          "runtime_warmup": 1.5984593120000001,
+          "runtimes": [
+            1.332184394,
+            1.3259383600000001,
+            1.328435043,
+            1.324206148
+          ],
+          "valid": 1,
+          "rate": 5889.9247497998149,
+          "work": 7820,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Text Processing",
+          "id": 202,
+          "units": 25,
+          "threads": 1,
+          "score": 1066,
+          "factory_clock": 94.326248369000012,
+          "factory_runtime": 0.14970615400000001,
+          "workload_clock": 94.475975991000013,
+          "runtime": 2.238144498,
+          "runtime_warmup": 2.458976383,
+          "runtimes": [
+            2.3921194690000003,
+            2.2243712550000003,
+            2.1539739920000001,
+            2.1821132759999999
+          ],
+          "valid": 1,
+          "rate": 85.338547252278431,
+          "work": 191,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Asset Compression",
+          "id": 203,
+          "units": 2,
+          "threads": 1,
+          "score": 1180,
+          "factory_clock": 111.213065556,
+          "factory_runtime": 0.083379928000000006,
+          "workload_clock": 111.296471627,
+          "runtime": 3.6600415222500002,
+          "runtime_warmup": 3.7190964390000003,
+          "runtimes": [
+            3.6266141960000002,
+            3.668331105,
+            3.6913234240000001,
+            3.6538973640000001
+          ],
+          "valid": 1,
+          "rate": 38337892.930170842,
+          "work": 140318280,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Object Detection",
+          "id": 301,
+          "units": 20,
+          "threads": 1,
+          "score": 387,
+          "factory_clock": 134.6621557,
+          "factory_runtime": 0.12497163600000001,
+          "workload_clock": 134.78714784000002,
+          "runtime": 1.3813264322499998,
+          "runtime_warmup": 1.5260960680000002,
+          "runtimes": [
+            1.368105806,
+            1.37944332,
+            1.376957556,
+            1.400799047
+          ],
+          "valid": 1,
+          "rate": 11.58306945154021,
+          "work": 16,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Background Blur",
+          "id": 302,
+          "units": 20,
+          "threads": 1,
+          "score": 1293,
+          "factory_clock": 146.86510949200002,
+          "factory_runtime": 0.16981505600000002,
+          "workload_clock": 147.034944537,
+          "runtime": 1.86866305175,
+          "runtime_warmup": 1.9009692480000002,
+          "runtimes": [
+            1.866276271,
+            1.8605115240000001,
+            1.8823510110000001,
+            1.8655134010000001
+          ],
+          "valid": 1,
+          "rate": 5.3514195566905522,
+          "work": 10,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Horizon Detection",
+          "id": 401,
+          "units": 9,
+          "threads": 1,
+          "score": 1524,
+          "factory_clock": 161.42530073500001,
+          "factory_runtime": 0.48349865700000005,
+          "workload_clock": 161.90883908800001,
+          "runtime": 1.0118797935000001,
+          "runtime_warmup": 1.0940316840000002,
+          "runtimes": [
+            0.97137807400000009,
+            1.1288069430000001,
+            0.99237416300000003,
+            0.95495999400000009
+          ],
+          "valid": 1,
+          "rate": 47436464.596226759,
+          "work": 48000000,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Object Remover",
+          "id": 402,
+          "units": 9,
+          "threads": 1,
+          "score": 1002,
+          "factory_clock": 172.097392746,
+          "factory_runtime": 0.27742655799999999,
+          "workload_clock": 172.37485013400001,
+          "runtime": 4.6845850625000001,
+          "runtime_warmup": 4.7174770760000007,
+          "runtimes": [
+            4.6688022470000003,
+            4.6711228089999999,
+            4.7261135550000004,
+            4.6723016390000005
+          ],
+          "valid": 1,
+          "rate": 77044864.205622479,
+          "work": 360923220,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "HDR",
+          "id": 403,
+          "units": 9,
+          "threads": 1,
+          "score": 1100,
+          "factory_clock": 200.84581625200002,
+          "factory_runtime": 0.020927549,
+          "workload_clock": 200.86676641300002,
+          "runtime": 2.0578870595000001,
+          "runtime_warmup": 2.4226339430000001,
+          "runtimes": [
+            2.039360743,
+            2.0543818410000001,
+            2.0426681550000003,
+            2.0951374990000002
+          ],
+          "valid": 1,
+          "rate": 32292104.512356501,
+          "work": 66453504,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Photo Filter",
+          "id": 404,
+          "units": 20,
+          "threads": 1,
+          "score": 1025,
+          "factory_clock": 216.557482972,
+          "factory_runtime": 0.00073141100000000006,
+          "workload_clock": 216.55823645800001,
+          "runtime": 0.9836956335,
+          "runtime_warmup": 1.053045893,
+          "runtimes": [
+            0.94820460000000006,
+            0.96289282700000001,
+            1.0369524160000001,
+            0.98673269100000005
+          ],
+          "valid": 1,
+          "rate": 10.165746049334274,
+          "work": 10,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Ray Tracer",
+          "id": 501,
+          "units": 9,
+          "threads": 1,
+          "score": 1173,
+          "factory_clock": 227.64306646600002,
+          "factory_runtime": 1.9527762620000002,
+          "workload_clock": 229.595904918,
+          "runtime": 0.88098529550000004,
+          "runtime_warmup": 0.88857460900000007,
+          "runtimes": [
+            0.88144950300000002,
+            0.88317539100000009,
+            0.87995937600000007,
+            0.8793569120000001
+          ],
+          "valid": 1,
+          "rate": 1135092.7252792041,
+          "work": 1000000,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Structure from Motion",
+          "id": 502,
+          "units": 9,
+          "threads": 1,
+          "score": 1268,
+          "factory_clock": 239.34453185400002,
+          "factory_runtime": 0.35708178800000001,
+          "workload_clock": 239.70163458800002,
+          "runtime": 1.5945810802500002,
+          "runtime_warmup": 1.6374551640000001,
+          "runtimes": [
+            1.5250791400000001,
+            1.6026071530000001,
+            1.6051524320000001,
+            1.6454855960000001
+          ],
+          "valid": 1,
+          "rate": 40135.933376285895,
+          "work": 64000,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Multi-Core",
+      "id": 2,
+      "score": 7932,
+      "valid": 1,
+      "workloads": [
+        {
+          "name": "File Compression",
+          "id": 101,
+          "units": 2,
+          "threads": 36,
+          "score": 4048,
+          "factory_clock": 252.72882770700002,
+          "factory_runtime": 0.17338115500000001,
+          "workload_clock": 252.90223665200003,
+          "runtime": 1.0259992105,
+          "runtime_warmup": 1.0519282840000002,
+          "runtimes": [
+            1.018162435,
+            1.0358829980000002,
+            1.0193802520000002,
+            1.030571157
+          ],
+          "valid": 1,
+          "rate": 609609825.8157481,
+          "work": 625459200,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Navigation",
+          "id": 102,
+          "units": 26,
+          "threads": 36,
+          "score": 11888,
+          "factory_clock": 263.06713950200003,
+          "factory_runtime": 5.9372000000000007e-5,
+          "workload_clock": 263.06722709000002,
+          "runtime": 0.33506633800000002,
+          "runtime_warmup": 0.339652232,
+          "runtimes": [
+            0.33213888699999999,
+            0.34076055,
+            0.33090395300000003,
+            0.336461962
+          ],
+          "valid": 1,
+          "rate": 71.627607068066624,
+          "work": 24,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "HTML5 Browser",
+          "id": 103,
+          "units": 25,
+          "threads": 36,
+          "score": 9943,
+          "factory_clock": 270.105795984,
+          "factory_runtime": 0.027346976000000002,
+          "workload_clock": 270.13315917599999,
+          "runtime": 0.15720258149999999,
+          "runtime_warmup": 0.23420028800000001,
+          "runtimes": [
+            0.160076303,
+            0.15536201900000002,
+            0.15920859500000001,
+            0.154163409
+          ],
+          "valid": 1,
+          "rate": 203.5589981707775,
+          "work": 32,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "PDF Renderer",
+          "id": 104,
+          "units": 9,
+          "threads": 36,
+          "score": 9152,
+          "factory_clock": 276.460633497,
+          "factory_runtime": 0.0034676560000000004,
+          "workload_clock": 276.46412540200004,
+          "runtime": 0.66189454999999997,
+          "runtime_warmup": 0.80336235700000003,
+          "runtimes": [
+            0.70192371200000003,
+            0.679922841,
+            0.63433945800000002,
+            0.63139218900000005
+          ],
+          "valid": 1,
+          "rate": 211050174.079844,
+          "work": 139692960,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Photo Library",
+          "id": 105,
+          "units": 20,
+          "threads": 36,
+          "score": 9243,
+          "factory_clock": 285.12925702000001,
+          "factory_runtime": 0.076689604000000008,
+          "workload_clock": 285.20596485200002,
+          "runtime": 0.51019508100000011,
+          "runtime_warmup": 0.97942725300000011,
+          "runtimes": [
+            0.52016140600000005,
+            0.49375997500000002,
+            0.51972250100000006,
+            0.50713644200000008
+          ],
+          "valid": 1,
+          "rate": 125.44221295618486,
+          "work": 64,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Clang",
+          "id": 201,
+          "units": 23,
+          "threads": 36,
+          "score": 16338,
+          "factory_clock": 295.32625525000003,
+          "factory_runtime": 0.0062144880000000007,
+          "workload_clock": 295.33248976700003,
+          "runtime": 1.16617969725,
+          "runtime_warmup": 1.211769498,
+          "runtimes": [
+            1.1425622600000001,
+            1.1696359360000002,
+            1.1785861900000001,
+            1.1739344030000001
+          ],
+          "valid": 1,
+          "rate": 80467.873194231259,
+          "work": 93840,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Text Processing",
+          "id": 202,
+          "units": 25,
+          "threads": 1,
+          "score": 1396,
+          "factory_clock": 306.23493906000004,
+          "factory_runtime": 0.064580588000000008,
+          "workload_clock": 306.299541358,
+          "runtime": 1.7083746780000002,
+          "runtime_warmup": 1.7540163860000002,
+          "runtimes": [
+            1.7255512030000002,
+            1.716954136,
+            1.7057666580000002,
+            1.6852267150000002
+          ],
+          "valid": 1,
+          "rate": 111.80217223987675,
+          "work": 191,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Asset Compression",
+          "id": 203,
+          "units": 2,
+          "threads": 36,
+          "score": 16266,
+          "factory_clock": 320.19755932200002,
+          "factory_runtime": 0.062237514000000001,
+          "workload_clock": 320.25982019900005,
+          "runtime": 0.26549988975,
+          "runtime_warmup": 0.26562924200000004,
+          "runtimes": [
+            0.26428244500000003,
+            0.26606342900000002,
+            0.263910547,
+            0.26774313799999999
+          ],
+          "valid": 1,
+          "rate": 528505982.17621297,
+          "work": 140318280,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Object Detection",
+          "id": 301,
+          "units": 20,
+          "threads": 36,
+          "score": 3404,
+          "factory_clock": 326.59602014800004,
+          "factory_runtime": 0.256716055,
+          "workload_clock": 326.85275598500004,
+          "runtime": 0.62828355925000001,
+          "runtime_warmup": 1.4241872200000001,
+          "runtimes": [
+            0.6290559,
+            0.62733185000000002,
+            0.61601618200000008,
+            0.64073030500000006
+          ],
+          "valid": 1,
+          "rate": 101.86483325522416,
+          "work": 64,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Background Blur",
+          "id": 302,
+          "units": 20,
+          "threads": 36,
+          "score": 6912,
+          "factory_clock": 335.93093040100001,
+          "factory_runtime": 0.149934813,
+          "workload_clock": 336.08088851300005,
+          "runtime": 0.34958286775000003,
+          "runtime_warmup": 0.49326247000000001,
+          "runtimes": [
+            0.36398829200000005,
+            0.34773490500000004,
+            0.33502362300000005,
+            0.35158465100000003
+          ],
+          "valid": 1,
+          "rate": 28.605520815028555,
+          "work": 10,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Horizon Detection",
+          "id": 401,
+          "units": 9,
+          "threads": 36,
+          "score": 14438,
+          "factory_clock": 342.990874088,
+          "factory_runtime": 0.33750907500000005,
+          "workload_clock": 343.32841019,
+          "runtime": 0.10683997150000001,
+          "runtime_warmup": 0.35281273300000005,
+          "runtimes": [
+            0.10612943300000001,
+            0.10377188900000001,
+            0.10802217900000001,
+            0.10943638500000001
+          ],
+          "valid": 1,
+          "rate": 449270056.19802135,
+          "work": 48000000,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Object Remover",
+          "id": 402,
+          "units": 9,
+          "threads": 36,
+          "score": 8049,
+          "factory_clock": 349.16270051000004,
+          "factory_runtime": 0.27214858600000003,
+          "workload_clock": 349.434872117,
+          "runtime": 0.58322785399999999,
+          "runtime_warmup": 0.66791606000000003,
+          "runtimes": [
+            0.62443160800000008,
+            0.553534042,
+            0.60448682900000006,
+            0.55045893700000004
+          ],
+          "valid": 1,
+          "rate": 618837419.24301171,
+          "work": 360923220,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "HDR",
+          "id": 403,
+          "units": 9,
+          "threads": 36,
+          "score": 8556,
+          "factory_clock": 357.45625744200004,
+          "factory_runtime": 0.0062908010000000004,
+          "workload_clock": 357.46257147100005,
+          "runtime": 0.26468516525000002,
+          "runtime_warmup": 0.49964711000000001,
+          "runtimes": [
+            0.28643379800000002,
+            0.26245786000000004,
+            0.26042598700000003,
+            0.24942301600000003
+          ],
+          "valid": 1,
+          "rate": 251066220.26675895,
+          "work": 66453504,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Photo Filter",
+          "id": 404,
+          "units": 20,
+          "threads": 36,
+          "score": 4001,
+          "factory_clock": 364.09096043700004,
+          "factory_runtime": 0.00011564400000000001,
+          "workload_clock": 364.091114871,
+          "runtime": 0.25190860975000001,
+          "runtime_warmup": 0.30388438300000004,
+          "runtimes": [
+            0.30182823200000003,
+            0.237491586,
+            0.24108885600000002,
+            0.22722576500000002
+          ],
+          "valid": 1,
+          "rate": 39.696936162381405,
+          "work": 10,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Ray Tracer",
+          "id": 501,
+          "units": 9,
+          "threads": 36,
+          "score": 21723,
+          "factory_clock": 371.51495376700001,
+          "factory_runtime": 1.850516759,
+          "workload_clock": 373.36552994500005,
+          "runtime": 0.04757340425,
+          "runtime_warmup": 0.046680062000000001,
+          "runtimes": [
+            0.046653769000000005,
+            0.047325493000000003,
+            0.04765001,
+            0.048664345000000005
+          ],
+          "valid": 1,
+          "rate": 21020148.037860882,
+          "work": 1000000,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        },
+        {
+          "name": "Structure from Motion",
+          "id": 502,
+          "units": 9,
+          "threads": 36,
+          "score": 11934,
+          "factory_clock": 378.92908219200001,
+          "factory_runtime": 0.34481910900000001,
+          "workload_clock": 379.27391872800001,
+          "runtime": 0.16937163999999999,
+          "runtime_warmup": 0.251436628,
+          "runtimes": [
+            0.17037321600000002,
+            0.17185071100000002,
+            0.16797332400000001,
+            0.167289309
+          ],
+          "valid": 1,
+          "rate": 377867.27459213365,
+          "work": 64000,
+          "kernels": [],
+          "temperatures": [],
+          "thermal_state": 0,
+          "optimize_runtime": 0.0,
+          "transfer_runtime": 0.0
+        }
+      ]
+    }
+  ],
+  "complete_benchmark": 1
+}
