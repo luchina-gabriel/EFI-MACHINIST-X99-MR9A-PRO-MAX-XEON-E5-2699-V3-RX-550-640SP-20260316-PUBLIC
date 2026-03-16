@@ -1,5 +1,7 @@
 # Hackintosh, Machinist X99 MR9A Pro Max, Intel Xeon E5 2699 V3, 2x16Gb DDR 2133Mhz, AMD Radeon RX 550 640SP/Baffin
 
+<img width="1988" height="1186" alt="Portfolio" src="https://github.com/user-attachments/assets/920c7001-0d0a-4a99-90e5-9df6999495c3" />
+
 # Basic Information
 
 **macOS**: macOS Tahoe (26.3.2)
